@@ -8,6 +8,10 @@ Built on the MIT-licensed [`PSPRecomp`](framework/README.md) core and verified e
 
 ---
 
+## Game profiles
+
+The [God of War: Chains of Olympus iOS integration](profiles/god-of-war/README.md) includes the 0.9.5 Metal renderer, threaded runtime and live resolution menu.
+
 ## Architecture Highlights
 
 ### General-Purpose Metal GE Backend (`ios/Graphics/Metal/GeMetal.mm`)
